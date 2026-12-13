@@ -1,0 +1,1274 @@
+=== gaas_hf_numeric_eps6
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    78 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737190755715389
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737341204801510
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    48 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737040324467358
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737035427974234
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    29 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737346115300909
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737054877685921
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    48 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737326689762170
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044976704027
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    54 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737336540742575
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338356310929
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737043186738305
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737059407175124
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737322144582151
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    49 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737050702368634
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737330817718643
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    51 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737043485389378
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    48 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338063727464
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737331781251569
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    49 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737049785239137
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737190755715361
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -1.557581546895      0.082224912409     -0.029934098355
+ DEBUG|                   0.082224912409     -1.482181266988      0.007334941794
+ DEBUG|                  -0.029934098355      0.007334941794     -1.536709358326
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -1.557571790111      0.082225652188     -0.029934550992
+ DEBUG|                   0.082225652188     -1.482171614691      0.007334562275
+ DEBUG|                  -0.029934550992      0.007334562275     -1.536699304930
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                  -0.000009756785     -0.000000739779      0.000000452637
+ DEBUG|                  -0.000000739779     -0.000009652297      0.000000379519
+ DEBUG|                   0.000000452637      0.000000379519     -0.000010053396
+ DEBUG| Sum of differences                                        0.000032606347
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                           0.00 %             -0.00 %             -0.00 %
+ DEBUG|                          -0.00 %              0.00 %              0.01 %
+ DEBUG|                          -0.00 %              0.01 %              0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737190755715375
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737170916044278
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737210591048509
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717092     -77.73721059      -0.01983750      -0.01983753
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737195681936072
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737185795229010
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73719568     -77.73718580       0.00494335       0.00494337
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    32 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737177142406679
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737204360165777
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717714     -77.73720436      -0.01360888      -0.01360889
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983750     -0.01983753  -0.00000003       -0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360888     -0.01360889  -0.00000001       -0.00
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737210580260509
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737170903631920
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73721058     -77.73717090       0.01983831       0.01983834
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737185782870682
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737195671093147
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73718578     -77.73719567      -0.00494411      -0.00494413
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737204347629444
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737177131765293
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73720435     -77.73717713       0.01360793       0.01360794
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01983831      0.01983834   0.00000003       -0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360793      0.01360794   0.00000001       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983750     -0.01983753  -0.00000003       -0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360888     -0.01360889  -0.00000001       -0.00
+ DEBUG|    2      x          0.01983831      0.01983834   0.00000003       -0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360793      0.01360794   0.00000001       -0.00
+ DEBUG| Sum of differences:                               0.00000011        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_hf_numeric_eps7
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    71 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191610575223
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737342058779362
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737041180153597
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737036283571442
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    28 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737346969368204
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737055733533211
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    50 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737327543710592
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737045832314408
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    53 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737337394856695
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737339210369427
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044042404875
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737060263011756
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    33 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737322998539085
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737051558125231
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737331671699451
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    51 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044341107350
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    52 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338917686458
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737332635250525
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737050641038351
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    59 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191610575280
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -1.557572378464      0.082225530240     -0.029934392165
+ DEBUG|                   0.082225530240     -1.482172239800      0.007334759587
+ DEBUG|                  -0.029934392165      0.007334759587     -1.536699906496
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -1.557571738987      0.082225625878     -0.029934546844
+ DEBUG|                   0.082225625878     -1.482171553788      0.007334582906
+ DEBUG|                  -0.029934546844      0.007334582906     -1.536699239227
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                  -0.000000639477     -0.000000095638      0.000000154678
+ DEBUG|                  -0.000000095638     -0.000000686012      0.000000176681
+ DEBUG|                   0.000000154678      0.000000176681     -0.000000667269
+ DEBUG| Sum of differences                                        0.000002846753
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                           0.00 %             -0.00 %             -0.00 %
+ DEBUG|                          -0.00 %              0.00 %              0.00 %
+ DEBUG|                          -0.00 %              0.00 %              0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191610575266
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171770827800
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211445936609
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717177     -77.73721145      -0.01983755      -0.01983755
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196536790748
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186650105556
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73719654     -77.73718665       0.00494334       0.00494337
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737177997281407
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205215026307
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717800     -77.73720522      -0.01360887      -0.01360887
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000001        0.00
+ DEBUG|    1      y          0.00494334      0.00494337   0.00000003       -0.00
+ DEBUG|    1      z         -0.01360887     -0.01360887  -0.00000000       -0.00
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211435148623
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171758415386
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73721144     -77.73717176       0.01983837       0.01983836
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186637747214
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196525947780
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73718664     -77.73719653      -0.00494410      -0.00494413
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205202489989
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737177986640091
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73720520     -77.73717799       0.01360792       0.01360793
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01983837      0.01983836  -0.00000001        0.00
+ DEBUG|    2      y         -0.00494410     -0.00494413  -0.00000003       -0.00
+ DEBUG|    2      z          0.01360792      0.01360793   0.00000000       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000001        0.00
+ DEBUG|    1      y          0.00494334      0.00494337   0.00000003       -0.00
+ DEBUG|    1      z         -0.01360887     -0.01360887  -0.00000000       -0.00
+ DEBUG|    2      x          0.01983837      0.01983836  -0.00000001        0.00
+ DEBUG|    2      y         -0.00494410     -0.00494413  -0.00000003       -0.00
+ DEBUG|    2      z          0.01360792      0.01360793   0.00000000       -0.00
+ DEBUG| Sum of differences:                               0.00000007        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_hf_numeric_eps8
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    75 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191675139400
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737342123258514
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737041244790944
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737036348181093
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    28 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737347033875352
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737055798182837
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737327608177665
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737045896923931
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    65 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737337459363644
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737339274850584
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044107040390
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737060327662306
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737323063006642
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    47 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737051622756866
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    34 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737331736184345
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    50 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044405736583
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    62 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338982174009
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737332699711402
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737050705694173
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    56 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191675139371
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -1.557571616236      0.082225601090     -0.029934537836
+ DEBUG|                   0.082225601090     -1.482171476204      0.007334625906
+ DEBUG|                  -0.029934537836      0.007334625906     -1.536699135262
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -1.557571672811      0.082225624006     -0.029934547305
+ DEBUG|                   0.082225624006     -1.482171491237      0.007334582826
+ DEBUG|                  -0.029934547305      0.007334582826     -1.536699175921
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                   0.000000056575     -0.000000022916      0.000000009469
+ DEBUG|                  -0.000000022916      0.000000015033      0.000000043080
+ DEBUG|                   0.000000009469      0.000000043080      0.000000040659
+ DEBUG| Sum of differences                                        0.000000263196
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                          -0.00 %             -0.00 %             -0.00 %
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG|                          -0.00 %              0.00 %             -0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    32 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191675139385
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171835389802
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211510490980
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717184     -77.73721151      -0.01983755      -0.01983755
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196601354242
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186714658250
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73719660     -77.73718671       0.00494335       0.00494337
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178061847345
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205279576699
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717806     -77.73720528      -0.01360886      -0.01360887
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211499702980
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171822977430
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73721150     -77.73717182       0.01983836       0.01983836
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186702299894
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196590511303
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73718670     -77.73719659      -0.00494411      -0.00494413
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205267040366
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178051206030
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73720527     -77.73717805       0.01360792       0.01360792
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG| Sum of differences:                               0.00000006        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_hf_numeric_eps9
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    75 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678529584
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737342126644577
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737041248185221
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737036351573366
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    28 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737347037263078
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737055801579785
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    47 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737327611561028
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737045900316474
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    56 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737337462751555
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737339278236746
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044110434439
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737060331059354
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737323066389934
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737051626151697
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    34 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737331739569854
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044409131215
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    55 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338985559433
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    47 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737332703095262
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    48 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737050709090624
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    49 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678529570
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -1.557571567749      0.082225616118     -0.029934547260
+ DEBUG|                   0.082225616118     -1.482171427033      0.007334617185
+ DEBUG|                  -0.029934547260      0.007334617185     -1.536699085711
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -1.557571669245      0.082225623687     -0.029934547192
+ DEBUG|                   0.082225623687     -1.482171487607      0.007334582947
+ DEBUG|                  -0.029934547192      0.007334582947     -1.536699172180
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                   0.000000101496     -0.000000007569     -0.000000000068
+ DEBUG|                  -0.000000007569      0.000000060573      0.000000034237
+ DEBUG|                  -0.000000000068      0.000000034237      0.000000086469
+ DEBUG| Sum of differences                                        0.000000332285
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG|                           0.00 %              0.00 %             -0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678529598
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171838779730
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211513881292
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717184     -77.73721151      -0.01983755      -0.01983755
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    48 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196604744369
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186718048434
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73719660     -77.73718672       0.00494335       0.00494337
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178065237657
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205282966656
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717807     -77.73720528      -0.01360886      -0.01360887
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211503093363
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171826367273
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73721150     -77.73717183       0.01983836       0.01983836
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186705690121
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196593901444
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73718671     -77.73719659      -0.00494411      -0.00494412
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205270430309
+ RI-RS d_lP computation:                                                 NUMERIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178054596285
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73720527     -77.73717805       0.01360792       0.01360792
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494412  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494412  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG| Sum of differences:                               0.00000005        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_hf_analytic_eps8
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    75 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678938302
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737342127052671
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737041248594608
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737036351982383
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    28 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737347037671611
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737055801989968
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737327611968340
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737045900725406
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    50 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737337463160088
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737339278644839
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044110843840
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737060331469522
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737323066797302
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737051626561311
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    34 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737331739977719
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044409540772
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    51 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338985967412
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737332703502787
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737050709500537
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678938288
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -1.557571558781      0.082225620222     -0.029934549426
+ DEBUG|                   0.082225620222     -1.482171418483      0.007334615114
+ DEBUG|                  -0.029934549426      0.007334615114     -1.536699076819
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -1.557571670497      0.082225623593     -0.029934547193
+ DEBUG|                   0.082225623593     -1.482171488952      0.007334583196
+ DEBUG|                  -0.029934547193      0.007334583196     -1.536699173636
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                   0.000000111716     -0.000000003371     -0.000000002233
+ DEBUG|                  -0.000000003371      0.000000070468      0.000000031918
+ DEBUG|                  -0.000000002233      0.000000031918      0.000000096817
+ DEBUG| Sum of differences                                        0.000000354043
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG|                           0.00 %              0.00 %             -0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    34 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678938316
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171839188463
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211514290166
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717184     -77.73721151      -0.01983755      -0.01983755
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196605153130
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186718457195
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73719661     -77.73718672       0.00494335       0.00494337
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    52 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178065646447
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205283375374
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717807     -77.73720528      -0.01360886      -0.01360887
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211503502166
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171826776049
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73721150     -77.73717183       0.01983836       0.01983836
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    47 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186706098839
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196594310205
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73718671     -77.73719659      -0.00494411      -0.00494413
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205270839056
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178055005131
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73720527     -77.73717806       0.01360792       0.01360792
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG| Sum of differences:                               0.00000006        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_hf_analytic_eps9
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    75 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678986008
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737342127100476
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737041248642228
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737036352029932
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    28 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737347037719417
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737055802037546
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737327612016173
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737045900772983
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    57 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737337463207837
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737339278692545
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044110891446
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737060331517171
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    34 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737323066845050
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737051626608817
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    36 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737331740025482
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    49 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044409588378
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    52 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338986015132
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737332703550535
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737050709548214
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    52 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678985965
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -1.557571560149      0.082225620127     -0.029934549578
+ DEBUG|                   0.082225620127     -1.482171419205      0.007334614772
+ DEBUG|                  -0.029934549578      0.007334614772     -1.536699077807
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -1.557571668687      0.082225623608     -0.029934547169
+ DEBUG|                   0.082225623608     -1.482171487055      0.007334583020
+ DEBUG|                  -0.029934547169      0.007334583020     -1.536699171623
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                   0.000000108537     -0.000000003481     -0.000000002408
+ DEBUG|                  -0.000000003481      0.000000067850      0.000000031752
+ DEBUG|                  -0.000000002408      0.000000031752      0.000000093816
+ DEBUG| Sum of differences                                        0.000000345486
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG|                           0.00 %              0.00 %             -0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    33 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191678986022
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171839236055
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211514337829
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717184     -77.73721151      -0.01983755      -0.01983755
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196605200779
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186718504887
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73719661     -77.73718672       0.00494335       0.00494337
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    46 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178065694067
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205283423137
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717807     -77.73720528      -0.01360886      -0.01360887
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211503549872
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171826823698
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73721150     -77.73717183       0.01983836       0.01983836
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186706146574
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196594357897
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73718671     -77.73719659      -0.00494411      -0.00494413
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205270886733
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178055052766
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73720527     -77.73717806       0.01360792       0.01360792
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983755     -0.01983755   0.00000000        0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ DEBUG|    2      x          0.01983836      0.01983836  -0.00000000        0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG| Sum of differences:                               0.00000006        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_hf_auto_eps6
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    78 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191684991757
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737342133174124
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737041254650450
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737036358038722
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    30 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737347043792440
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737055808035663
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    50 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737327618030065
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    41 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737045906781120
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    48 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737337469220805
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737339284707232
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044116898161
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737060337513839
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737323072859795
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737051632606082
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    34 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737331746037768
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    50 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737044415584649
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    54 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737338992088482
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737332709564200
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737050715543987
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    53 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191684991771
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -1.557571774085      0.082225673003     -0.029934627115
+ DEBUG|                   0.082225673003     -1.482171480460      0.007334622809
+ DEBUG|                  -0.029934627115      0.007334622809     -1.536699324081
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -1.557571726791      0.082225622779     -0.029934543064
+ DEBUG|                   0.082225622779     -1.482171554263      0.007334589160
+ DEBUG|                  -0.029934543064      0.007334589160     -1.536699249663
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                  -0.000000047294      0.000000050224     -0.000000084051
+ DEBUG|                   0.000000050224      0.000000073802      0.000000033649
+ DEBUG|                  -0.000000084051      0.000000033649     -0.000000074418
+ DEBUG| Sum of differences                                        0.000000531363
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                           0.00 %              0.00 %              0.00 %
+ DEBUG|                           0.00 %             -0.00 %              0.00 %
+ DEBUG|                           0.00 %              0.00 %              0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    33 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737191684991757
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    45 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171845300523
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211520345227
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717185     -77.73721152      -0.01983752      -0.01983755
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196611207082
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186724510039
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73719661     -77.73718672       0.00494335       0.00494337
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    44 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178071698324
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    35 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205289427720
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -77.73717807     -77.73720529      -0.01360886      -0.01360887
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983752     -0.01983755  -0.00000003       -0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    38 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737211509557241
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    42 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737171832888222
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73721151     -77.73717183       0.01983833       0.01983836
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    43 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737186712151725
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    40 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737196600364072
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73718671     -77.73719660      -0.00494411      -0.00494413
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    37 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737205276891345
+ RI-RS d_lP computation:                                                ANALYTIC
+ After RI-RS d_lP computation
+  *** SCF run converged in    39 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -77.737178061057037
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -77.73720528     -77.73717806       0.01360792       0.01360792
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01983833      0.01983836   0.00000003       -0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01983752     -0.01983755  -0.00000003       -0.00
+ DEBUG|    1      y          0.00494335      0.00494337   0.00000002       -0.00
+ DEBUG|    1      z         -0.01360886     -0.01360887  -0.00000001       -0.00
+ DEBUG|    2      x          0.01983833      0.01983836   0.00000003       -0.00
+ DEBUG|    2      y         -0.00494411     -0.00494413  -0.00000002       -0.00
+ DEBUG|    2      z          0.01360792      0.01360792   0.00000001       -0.00
+ DEBUG| Sum of differences:                               0.00000011        0.00
+ DEBUG|======================== END OF SUMMARY =================================

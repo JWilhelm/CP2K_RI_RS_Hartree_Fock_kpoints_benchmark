@@ -1,0 +1,348 @@
+=== gaas_pbe_c200
+  *** SCF run converged in    15 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892875017604382
+  *** SCF run converged in     7 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892865716900900
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892884288092304
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892886205106578
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892863801242413
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892883323898971
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892866685135033
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892887451254623
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892862553073329
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892866830177951
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892883176508548
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892882211284231
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892867797366804
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892885967585542
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892864036531478
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892883608804240
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892866396929719
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892868315207437
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892881694413589
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892875017604410
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                   0.104398522591     -0.005167219422      0.010248417281
+ DEBUG|                  -0.005167219422      0.105119076913      0.022867324160
+ DEBUG|                   0.010248417281      0.022867324160      0.104666722318
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                   0.104398429382     -0.005167250413      0.010248454859
+ DEBUG|                  -0.005167250413      0.105118988940      0.022867321786
+ DEBUG|                   0.010248454859      0.022867321786      0.104666642135
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                   0.000000093209      0.000000030991     -0.000000037578
+ DEBUG|                   0.000000030991      0.000000087973      0.000000002374
+ DEBUG|                  -0.000000037578      0.000000002374      0.000000080183
+ DEBUG| Sum of differences                                        0.000000403250
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                           0.00 %             -0.00 %             -0.00 %
+ DEBUG|                          -0.00 %              0.00 %              0.00 %
+ DEBUG|                          -0.00 %              0.00 %              0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892875017604410
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892865418450512
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892885600592479
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.89286542     -80.89288560      -0.01009107      -0.01007170
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892873286307704
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892877699072557
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.89287329     -80.89287770      -0.00220638      -0.00218747
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892882961157525
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892867979671777
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.89288296     -80.89286798       0.00749074       0.00750913
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01009107     -0.01007170   0.00001937        0.19
+ DEBUG|    1      y         -0.00220638     -0.00218747   0.00001891        0.86
+ DEBUG|    1      z          0.00749074      0.00750913   0.00001839       -0.24
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892885021015260
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892864880856393
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.89288502     -80.89286488       0.01007008       0.01007008
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892877285413206
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892872615597540
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.89287729     -80.89287262       0.00233491       0.00233491
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892867856736032
+  *** SCF run converged in    10 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.892882044695995
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.89286786     -80.89288204      -0.00709398      -0.00709398
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01007008      0.01007008   0.00000000       -0.00
+ DEBUG|    2      y          0.00233491      0.00233491   0.00000000       -0.00
+ DEBUG|    2      z         -0.00709398     -0.00709398  -0.00000000       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01009107     -0.01007170   0.00001937        0.19
+ DEBUG|    1      y         -0.00220638     -0.00218747   0.00001891        0.86
+ DEBUG|    1      z          0.00749074      0.00750913   0.00001839       -0.24
+ DEBUG|    2      x          0.01007008      0.01007008   0.00000000       -0.00
+ DEBUG|    2      y          0.00233491      0.00233491   0.00000000       -0.00
+ DEBUG|    2      z         -0.00709398     -0.00709398  -0.00000000       -0.00
+ DEBUG| Sum of differences:                               0.00005667        0.86
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_pbe_c400
+  *** SCF run converged in    15 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880506138490617
+  *** SCF run converged in     7 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880498344862062
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880513899307687
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880514826027024
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880497420539456
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880511954258338
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880500294914981
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880516075430819
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880496169174151
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880499447023439
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880512798825322
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880510852756402
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880501396042348
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880514606502516
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880497637896156
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880512255578324
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880499990386198
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880500917302825
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880511331457384
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880506138490631
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                   0.077718267327     -0.010415338007      0.004949610851
+ DEBUG|                  -0.010415338007      0.078515481953      0.017526362170
+ DEBUG|                   0.004949610851      0.017526362170      0.078170080242
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                   0.077718187149     -0.010415365141      0.004949652201
+ DEBUG|                  -0.010415365141      0.078515405991      0.017526362863
+ DEBUG|                   0.004949652201      0.017526362863      0.078170012008
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                   0.000000080177      0.000000027134     -0.000000041350
+ DEBUG|                   0.000000027134      0.000000075962     -0.000000000693
+ DEBUG|                  -0.000000041350     -0.000000000693      0.000000068234
+ DEBUG| Sum of differences                                        0.000000362726
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                           0.00 %             -0.00 %             -0.00 %
+ DEBUG|                          -0.00 %              0.00 %             -0.00 %
+ DEBUG|                          -0.00 %             -0.00 %              0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880506138490603
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880495710745961
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880516452442649
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.88049571     -80.88051645      -0.01037085      -0.01037081
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880503417758732
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880508744613422
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.88050342     -80.88050874      -0.00266343      -0.00266338
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880512810883744
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880499352005700
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.88051281     -80.88049935       0.00672944       0.00672948
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01037085     -0.01037081   0.00000004        0.00
+ DEBUG|    1      y         -0.00266343     -0.00266338   0.00000004        0.00
+ DEBUG|    1      z          0.00672944      0.00672948   0.00000004       -0.00
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880516513840575
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880495630284472
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.88051651     -80.88049563       0.01044178       0.01044178
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880508803458611
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880503339751684
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.88050880     -80.88050334       0.00273185       0.00273185
+  *** SCF run converged in     9 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880499407434215
+  *** SCF run converged in    10 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.880512736116444
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.88049941     -80.88051274      -0.00666434      -0.00666434
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01044178      0.01044178   0.00000000       -0.00
+ DEBUG|    2      y          0.00273185      0.00273185   0.00000000       -0.00
+ DEBUG|    2      z         -0.00666434     -0.00666434  -0.00000000       -0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01037085     -0.01037081   0.00000004        0.00
+ DEBUG|    1      y         -0.00266343     -0.00266338   0.00000004        0.00
+ DEBUG|    1      z          0.00672944      0.00672948   0.00000004       -0.00
+ DEBUG|    2      x          0.01044178      0.01044178   0.00000000       -0.00
+ DEBUG|    2      y          0.00273185      0.00273185   0.00000000       -0.00
+ DEBUG|    2      z         -0.00666434     -0.00666434  -0.00000000       -0.00
+ DEBUG| Sum of differences:                               0.00000013        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+=== gaas_pbe0_c400
+  *** SCF run converged in    31 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166577693584486
+  *** SCF run converged in    19 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166588942848961
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566420314595
+  *** SCF run converged in    28 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566020731494
+  *** SCF run converged in    17 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166589346861713
+  *** SCF run converged in    24 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566683079523
+  *** SCF run converged in    25 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166588687216674
+  *** SCF run converged in    24 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566171040202
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166589193086324
+  *** SCF run converged in    30 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166590027502806
+  *** SCF run converged in    22 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166565339090397
+  *** SCF run converged in    21 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566194775982
+  *** SCF run converged in    21 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166589173705844
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166567126592113
+  *** SCF run converged in    26 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166588236300882
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566567223839
+  *** SCF run converged in    21 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166588798183682
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166588928800977
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566440644587
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166577693584472
+ DEBUG| Numerical pv_virial [a.u.]
+ DEBUG|                  -0.121211434064      0.002978633444     -0.000730525621
+ DEBUG|                   0.002978633444     -0.123004883736      0.004070859072
+ DEBUG|                  -0.000730525621      0.004070859072     -0.115891321640
+ DEBUG| Analytical pv_virial [a.u.]
+ DEBUG|                  -0.121211576667      0.002978591671     -0.000730442654
+ DEBUG|                   0.002978591671     -0.123005004986      0.004070853951
+ DEBUG|                  -0.000730442654      0.004070853951     -0.115891471059
+ DEBUG| Difference pv_virial [a.u.]
+ DEBUG|                   0.000000142603      0.000000041773     -0.000000082968
+ DEBUG|                   0.000000041773      0.000000121249      0.000000005121
+ DEBUG|                  -0.000000082968      0.000000005121      0.000000149420
+ DEBUG| Sum of differences                                        0.000000672995
+ DEBUG| Relative error pv_virial
+ DEBUG| Threshold value for error check [a.u.]                    1.00000000E-05
+ DEBUG|                          -0.00 %              0.00 %              0.01 %
+ DEBUG|                           0.00 %             -0.00 %              0.00 %
+ DEBUG|                           0.01 %              0.00 %             -0.00 %
+ DEBUG| Maximum accepted error                                            0.20 %
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166577693584458
+  *** SCF run converged in    25 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566699856588
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166588587959978
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.16656670     -80.16658859      -0.01094405      -0.01094399
+  *** SCF run converged in    25 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166577606711797
+  *** SCF run converged in    27 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166577682265881
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.16657761     -80.16657768      -0.00003778      -0.00003770
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166583554769346
+  *** SCF run converged in    24 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166571731717156
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    1     -80.16658355     -80.16657173       0.00591153       0.00591157
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01094405     -0.01094399   0.00000007        0.00
+ DEBUG|    1      y         -0.00003778     -0.00003770   0.00000007        0.19
+ DEBUG|    1      z          0.00591153      0.00591157   0.00000005       -0.00
+  *** SCF run converged in    24 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166588666239761
+  *** SCF run converged in    19 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166566595525381
+ DEBUG| Atom    E(x + 0.0010)    E(x - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.16658867     -80.16656660       0.01103536       0.01103535
+  *** SCF run converged in    26 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166577755921224
+  *** SCF run converged in    25 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166577507035498
+ DEBUG| Atom    E(y + 0.0010)    E(y - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.16657776     -80.16657751       0.00012444       0.00012443
+  *** SCF run converged in    23 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166571801110010
+  *** SCF run converged in    24 steps ***
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -80.166583459197668
+ DEBUG| Atom    E(z + 0.0010)    E(z - 0.0010)     f(numerical)    f(analytical)
+ DEBUG|    2     -80.16657180     -80.16658346      -0.00582904      -0.00582904
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          0.01103536      0.01103535  -0.00000001        0.00
+ DEBUG|    2      y          0.00012444      0.00012443  -0.00000002        0.01
+ DEBUG|    2      z         -0.00582904     -0.00582904   0.00000000        0.00
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x         -0.01094405     -0.01094399   0.00000007        0.00
+ DEBUG|    1      y         -0.00003778     -0.00003770   0.00000007        0.19
+ DEBUG|    1      z          0.00591153      0.00591157   0.00000005       -0.00
+ DEBUG|    2      x          0.01103536      0.01103535  -0.00000001        0.00
+ DEBUG|    2      y          0.00012444      0.00012443  -0.00000002        0.01
+ DEBUG|    2      z         -0.00582904     -0.00582904   0.00000000        0.00
+ DEBUG| Sum of differences:                               0.00000021        0.19
+ DEBUG|======================== END OF SUMMARY =================================

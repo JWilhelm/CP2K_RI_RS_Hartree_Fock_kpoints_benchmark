@@ -1,0 +1,35 @@
+gap opening = HSE06 gap - PBE gap [eV]; columns: FHI-aims opening, CP2K minus FHI-aims with GTH-PBE / GTH-PBE0
+solid      aims  GTH-PBE  GTH-PBE0
+Si         0.59    -0.01     -0.01
+SiC        0.96    -0.03     -0.03
+BP         0.77    +0.00     +0.01
+AlP        0.73    -0.01     +0.02
+AlAs       0.65    -0.03     -0.01
+GaP        0.66    -0.01     +0.01
+GaAs       0.79    -0.14     -0.01
+InP        0.71    -0.07     +0.01
+ZnS        1.13    -0.16     +0.02
+ZnSe       0.98    -0.19     +0.02
+ZnTe       0.89    -0.20     -0.01
+CdSe       0.81    -0.19     +0.02
+CdTe       0.75    -0.20     +0.00
+GaN-zb     1.20    -0.14     +0.01
+GaN-wz     1.23    -0.13     +0.01
+C          1.22    -0.02     -0.04
+AlSb       0.53    -0.05     -0.01
+BN         1.42    -0.04     -0.04
+CdS        0.91    -0.15     +0.04
+MgS        1.03    +0.02     -0.01
+MgTe       0.79    -0.05     -0.03
+AlN        1.42    -0.04     -0.04
+MgO        1.76    -0.07     -0.04
+BAs        0.68    -0.03     -0.03
+MgSe       0.87    -0.03     +0.02
+BaS        0.87    +0.00     +0.00
+BaSe       0.80    -0.04     -0.03
+BaTe       0.68    -0.07     -0.03
+NaCl       1.30    +0.02     -0.00
+LiCl       1.31    +0.04     -0.00
+LiF        2.22    -0.03     +0.01
+CP2K - FHI-aims, GTH-PBE : N = 31, mean -0.066 eV, mean absolute deviation 0.071 eV, largest -0.20 eV
+CP2K - FHI-aims, GTH-PBE0: N = 31, mean -0.005 eV, mean absolute deviation 0.018 eV, largest -0.04 eV

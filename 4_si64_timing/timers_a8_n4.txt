@@ -1,0 +1,157 @@
+ GLOBAL| Number of threads for this process                                    8
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -252.004112067215061
+ STRESS| Analytical stress tensor [bar]
+ STRESS|                        x                   y                   z
+ STRESS|      x        5.37160892344E+03   1.18605651705E+01  -4.90434343371E-04
+ STRESS|      y        1.18605651705E+01   5.23603542048E+03   4.40535235463E-04
+ STRESS|      z       -4.90434343371E-04   4.40535235463E-04   5.27030336867E+03
+ STRESS| 1/3 Trace                                             5.29264923753E+03
+ STRESS| Determinant                                           1.48231466417E+11
+ STRESS| Eigenvectors and eigenvalues of the analytical stress tensor [bar]
+ STRESS|                        1                   2                   3
+ STRESS| Eigenvalues   5.23500562829E+03   5.27030336867E+03   5.37263871563E+03
+ STRESS|      x          -0.086499454915      0.000003206124      0.996251898010
+ STRESS|      y           0.996251897922      0.000013965285      0.086499454863
+ STRESS|      z          -0.000013635614      0.999999999897     -0.000004402097
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-13 18:35:22.198
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.031    0.041 3910.471 3910.473
+ qs_forces                            1  2.0    0.001    0.001 3910.288 3910.289
+ rebuild_ks_matrix                   16  6.8    0.000    0.001 3840.183 3840.186
+ qs_ks_build_kohn_sham_matrix        16  7.8    0.005    0.007 3840.182 3840.185
+ hfx_ks_matrix_kp                    16  8.8    0.004    0.004 3836.615 3837.302
+ qs_ks_update_qs_env_forces           1  3.0    0.000    0.000 2515.584 2515.586
+ hfx_ri_rs_kp_forces_stress           1  7.0   16.514   31.288 2490.321 2490.390
+ forces_stress_from_fit_coeffic       1  8.0    0.944    1.090 2331.529 2331.537
+ forces_stress_from_d_lP_analyt       1  9.0 1395.835 2181.577 2217.772 2218.444
+ mp_allgather_d12                     1 10.0  785.783 1416.770  785.783 1416.770
+ qs_energies                          1  3.0    0.002    0.002 1394.619 1394.620
+ scf_env_do_scf                       1  4.0    0.000    0.000 1391.833 1391.834
+ scf_env_do_scf_inner_loop           15  5.0    0.004    0.005 1391.833 1391.833
+ hfx_ri_rs_kp_update_ks              16  9.8    0.009    0.023 1346.055 1346.790
+ qs_ks_update_qs_env                 15  6.0    0.000    0.000 1324.759 1324.761
+ setup_ri_rs_exchange                 1 11.0    1.295    4.211  949.961  951.261
+ mp_alltoall_z11v                   146 13.4  367.100  570.487  367.100  570.487
+ project_ri_matrix_to_X_ll            1 12.0    2.227    7.335  258.702  378.481
+ compute_K_q_from_metric_and_co       1 12.0   67.992  210.419  118.924  368.959
+ exchange_matrix_and_energy          16 10.8  132.828  201.119  343.484  346.595
+ ri_rs_kp_create                      1 12.0    0.000    0.000  305.300  305.300
+ compute_Z_lP_q                       1 13.0    0.784    0.798  304.656  304.657
+ natural_orbitals_on_full_mesh        1 12.0    2.224    3.356  254.664  254.891
+ cp_cfm_copy_general                 64 13.0    0.000    0.000  251.969  254.619
+ mp_allgather_i                     145 14.5  250.013  252.283  250.013  252.283
+ cp_cfm_start_copy_general           64 14.0    0.006    0.010  249.551  251.491
+ compute_d_lP_R_analytic              1 14.0  200.329  227.448  244.391  244.391
+ mp_sum_d                           554  2.7   71.811  194.740   71.811  194.740
+ compute_G_ll_k_from_MOs             36 11.4   11.423   35.282   91.081  160.399
+ diag_complex                        22 11.6   35.505  103.503   35.505  103.503
+ add_ll_matrices_times_vectors       18 11.4   49.269   82.734   64.260  103.005
+ solve_for_Z_lP_q                     4 12.0   11.776   35.188   97.882   98.171
+ forces_stress_from_metric_and_       1  8.0   14.304   25.147   77.664   77.669
+ mp_sum_zm3                           2 13.0   66.275   72.429   66.275   72.429
+ sum_ewald_reciprocal                 2 13.0   21.867   66.016   21.867   66.017
+ qs_scf_new_mos_kp                   15  6.0    0.001    0.001   64.232   64.257
+ do_general_diag_kp                  15  7.0    0.012    0.044   64.231   64.256
+ sum_accumulator_over_rank_grou       1 15.0    1.552    1.598   40.556   61.735
+ mp_alltoall_d11v                  1219 12.5   51.570   61.603   51.570   61.603
+ solve_adjoint_Z_lP_q                 1  9.0    0.081    0.091   57.715   57.729
+ mp_sum_scatter_dv                33291 10.8   45.880   51.175   45.880   51.175
+ mp_comm_split_type                   9 13.8   27.407   48.646   27.407   48.646
+ local_complex_power                  1 13.0    0.031    0.113   14.161   46.000
+ ao_image_values_on_grid            405 11.3   39.372   43.093   39.372   43.093
+ bloch_matrices_of_images            19 10.8    9.752   10.086   36.992   40.934
+ mp_sum_dm                           58  5.3   19.150   32.115   19.150   32.115
+ mp_sum_scatter_zv                   19 11.8   27.240   31.333   27.240   31.333
+ B_lattice_of_own_ri_columns          1 10.0    4.330    6.643   29.982   30.025
+ mp_max_i                           594  2.9    9.610   26.346    9.610   26.346
+ cp_cfm_geeig                        15  8.0    0.000    0.000   17.384   25.504
+ Y_q_on_owned_rows                    1  9.0    7.196   22.401   25.416   25.429
+ add_images_of_bloch_matrices        17 10.6    7.304    7.616   24.331   25.146
+ kpoint_density_transform            16  7.8    0.005    0.008   24.711   25.053
+ kpoint_density_transform_batch      16  8.8    0.348    0.731   24.703   25.047
+ kpoint_operator_prepare             16  8.0    0.548    0.593   15.574   24.871
+ ao_values_on_nonzero_rows           56 10.0    2.896    3.053   23.933   24.686
+ mp_waitall_1                      3734 13.7   15.645   22.480   15.645   22.480
+ rskp_capture                        16  9.0    2.902    3.172   12.187   22.028
+ fourier_transform_d_lP_R_to_q        2 15.0    0.130    0.188   13.227   19.114
+ forces_stress_from_D_llp             1  9.0    3.056    3.291   18.340   18.823
+ mp_bcast_dv                         16 10.0    8.039   18.055    8.039   18.055
+ ri_2c_integrals_of_all_cells         2 10.5    0.002    0.003   14.857   17.999
+ mp_allgather_z12                    17 11.6   17.027   17.924   17.027   17.924
+ ewald_reciprocal_forces_stress       2  9.0    5.505   17.484    5.505   17.484
+ cp_cfm_cholesky_decompose           15  9.0    9.449   15.853    9.449   15.853
+ forces_stress_from_ao_values         1  8.0    1.827    3.351   12.247   14.377
+ compute_D_llp                        2 12.5    8.195    8.630   13.887   14.259
+ project_X_ll_to_ri_basis             1  8.0    3.748   11.972   12.911   13.107
+ kp_density_reduce                33280  9.8    0.024    0.026   11.523   13.081
+ mp_sum_root_rm                     142 15.1   12.288   12.720   12.288   12.720
+ forces_stress_from_metric_latt      11  9.0    0.885    6.627    1.604   11.830
+ mp_max_iv                           20 10.1    8.429   11.567    8.429   11.567
+ cp_cfm_heevd                        15  9.0    0.000    0.000    6.960    9.781
+ cp_cfm_heevd_base                   15 10.0    6.960    9.781    6.960    9.781
+ build_D_llp_R_full                   1 14.0    0.004    0.007    9.729    9.730
+ mp_sum_dm3                          16  9.3    5.375    9.286    5.375    9.286
+ kpoint_set_mo_occupation            15  8.0    0.001    0.001    5.262    9.172
+ unique_integral_blocks_of_rank       2 12.5    7.324    7.722    8.280    9.103
+ mp_bcast_i                       33280  9.8    5.667    7.442    5.667    7.442
+ dbcsr_complete_redistribute        367 11.7    0.233    0.273    5.931    5.968
+ copy_dbcsr_to_fm                   286 11.5    0.004    0.005    5.768    5.768
+ ab_contract                    ******* 10.4    0.876    5.470    0.876    5.470
+ kp_density_contract              33280  9.8    3.199    5.106    3.199    5.106
+ sum_up_and_integrate                16  8.8    0.001    0.001    2.958    3.950
+ integrate_v_rspace                  16  9.8    0.000    0.001    2.957    3.949
+ potential_pw2rs                     16 10.8    0.001    0.001    2.551    3.542
+ cp_cfm_finish_copy_general          64 14.0    0.001    0.002    2.417    3.341
+ ao_bloch_sums_on_grid                1 12.0    0.010    0.025    1.851    2.898
+ image_cells_with_ao_values           1  9.0    0.000    0.000    2.545    2.668
+ fft_wrap_pw1pw2                    287 10.6    0.002    0.002    1.642    2.630
+ fft3d_ps                           287 12.6    0.101    0.133    1.626    2.616
+ mp_sum_im                        33288  9.8    2.398    2.563    2.398    2.563
+ qs_rho_update_rho_low               16  6.0    0.001    0.006    2.489    2.506
+ calculate_rho_elec                  16  7.0    0.002    0.003    2.488    2.506
+ fft_wrap_pw1pw2_300                191 11.7    0.005    0.005    1.400    2.389
+ mp_alltoall_z22v                   287 14.6    1.331    2.361    1.331    2.361
+ kpoint_density_matrices             16  7.8    0.001    0.002    1.280    2.273
+ parallel_gemm_cfm                   16  8.8    0.000    0.000    1.270    2.263
+ parallel_gemm_cfm_gemm              16  9.8    0.000    0.000    1.270    2.262
+ cp_cfm_gemm                         16 10.8    1.270    2.262    1.270    2.262
+ rskp_route_create                   15  9.0    1.340    1.948    2.086    2.179
+ yz_to_x                             97 13.8    0.002    0.003    1.150    2.164
+ init_scf_run                         1  4.0    0.000    0.000    2.034    2.043
+ scf_env_initial_rho_setup            1  5.0    0.000    0.000    2.034    2.043
+ calculate_first_density_matrix       1  6.0    0.000    0.001    1.934    1.942
+ read_kpoints_restart                 1  7.0    0.000    0.004    1.925    1.926
+ mp_bcast_im                      33423  9.8    1.434    1.821    1.434    1.821
+ rs_scatter_matrices                 17  8.0    0.002    0.003    1.758    1.778
+ mp_waitany                        2304 12.2    1.624    1.762    1.624    1.762
+ mp_alltoall_i                        7 13.4    0.995    1.727    0.995    1.727
+ cp_fm_read_unformatted              81  8.0    0.131    0.409    1.661    1.694
+ mp_bcast_dm                       1784  9.0    1.538    1.659    1.538    1.659
+ transfer_pw2rs                      66 11.7    0.000    0.000    1.588    1.642
+ transfer_pw2rs_300                  18 12.3    0.012    0.101    0.986    1.285
+ mp_min_i                            55  9.1    0.754    1.273    0.754    1.273
+ mp_mem_node_per_rank_GB              8 12.5    0.002    0.003    0.581    1.217
+ transfer_pw2rs_100                  16 12.8    0.006    0.033    0.429    1.181
+ k_grid_to_cell_fft                  20 11.2    0.923    1.064    0.923    1.064
+ mp_sum_dv                         1921 16.7    0.680    1.018    0.680    1.018
+ cell_to_k_transform                 71 13.4    0.801    0.938    0.801    0.938
+ gather_d_lP_rows_within_rank_g       1 15.0    0.056    0.077    0.457    0.901
+ kp_density_plan                     16  9.8    0.006    0.007    0.534    0.878
+ zgemm_square_2                       1 14.0    0.265    0.863    0.265    0.863
+ ri_2c_integrals_cells_to_q_of_       1 13.0    0.109    0.217    0.630    0.816
+ mp_isend_dv                       1632 12.2    0.019    0.744    0.019    0.744
+ mp_alltoall_i22                    367 12.7    0.665    0.715    0.665    0.715
+ mp_max_d                          6888  8.0    0.442    0.709    0.442    0.709
+ build_2c_integrals                   2 11.5    0.273    0.347    0.506    0.649
+ optimize_ri_rs_grid                  1 13.0    0.000    0.000    0.643    0.643
+ cp_cfm_triangular_multiply          45  9.0    0.575    0.635    0.575    0.635
+ mp_alltoall_i11v                  1101 12.7    0.411    0.605    0.411    0.605
+ mp_alltoall_l22                     15 10.0    0.311    0.586    0.311    0.586
+ ri_rs_D_R_to_q                      24 13.0    0.000    0.000    0.526    0.578
+ qs_vxc_create                       16  8.8    0.000    0.000    0.498    0.505
+ xc_vxc_pw_create                    16  9.8    0.003    0.004    0.498    0.504
+ generate_auto_ri_basis_periodi       1 12.0    0.000    0.001    0.461    0.492
+ dbcsr_add_d                      14656 10.3    0.006    0.007    0.428    0.479
+ dbcsr_add_anytype                14656 11.3    0.087    0.176    0.421    0.472
+ cp_cfm_triangular_invert            15  9.0    0.391    0.466    0.391    0.466

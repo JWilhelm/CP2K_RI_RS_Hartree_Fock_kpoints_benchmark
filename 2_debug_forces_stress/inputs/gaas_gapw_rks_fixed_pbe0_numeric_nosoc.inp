@@ -1,0 +1,92 @@
+&GLOBAL
+  PRINT_LEVEL MEDIUM
+  PROJECT gaas_gapw_rks_fixed_pbe0_numeric_nosoc
+  RUN_TYPE DEBUG
+&END GLOBAL
+
+&DEBUG
+  DEBUG_FORCES T
+  DEBUG_STRESS_TENSOR T
+  DX 0.001
+  STOP_ON_MISMATCH F
+&END DEBUG
+
+&FORCE_EVAL
+  METHOD Quickstep
+  STRESS_TENSOR ANALYTICAL
+  &DFT
+    BASIS_SET_FILE_NAME BASIS_MOLOPT
+    POTENTIAL_FILE_NAME GTH_POTENTIALS
+    SORT_BASIS EXP
+    &KPOINTS
+      SCHEME MONKHORST-PACK 3 3 3
+    &END KPOINTS
+    &MGRID
+      CUTOFF 200
+      REL_CUTOFF 40
+    &END MGRID
+    &QS
+      EPS_DEFAULT 1.0E-12
+      METHOD GAPW
+    &END QS
+    &SCF
+      EPS_EIGVAL 1.0E-11
+      EPS_SCF 1.0E-8
+      MAX_SCF 1000
+      SCF_GUESS ATOMIC
+      &MIXING
+        METHOD BROYDEN_MIXING
+        ALPHA 0.2
+        BETA 0.5
+      &END MIXING
+      &PRINT
+        &RESTART OFF
+        &END RESTART
+      &END PRINT
+    &END SCF
+    &XC
+      &HF
+        FRACTION 0.25
+        &INTERACTION_POTENTIAL
+          POTENTIAL_TYPE COULOMB
+        &END INTERACTION_POTENTIAL
+        &RI_RS
+          D_LP_COMPUTATION NUMERIC
+          EPS_FILTER 1.0E-6
+          &AUTO_RI
+            RI_AO_RATIO 2
+          &END AUTO_RI
+          &GRID_OPTIMIZATION
+            MAX_ITER 2
+            RS_AO_RATIO 2
+          &END GRID_OPTIMIZATION
+        &END RI_RS
+      &END HF
+      &XC_FUNCTIONAL PBE
+        &PBE
+          SCALE_X 0.75
+        &END PBE
+      &END XC_FUNCTIONAL
+    &END XC
+  &END DFT
+  &SUBSYS
+    &CELL
+      A 0.0 2.83 2.83
+      B 2.83 0.0 2.83
+      C 2.83 2.83 0.0
+    &END CELL
+    &COORD
+      SCALED
+      Ga 0.00 0.00 0.00
+      As 0.26 0.25 0.235
+    &END COORD
+    &KIND Ga
+      BASIS_SET SZV-MOLOPT-SR-GTH
+      POTENTIAL GTH-PBE-q13
+    &END KIND
+    &KIND As
+      BASIS_SET SZV-MOLOPT-SR-GTH
+      POTENTIAL GTH-PBE-q5
+    &END KIND
+  &END SUBSYS
+&END FORCE_EVAL

@@ -1,0 +1,42 @@
+# HSE06 and PBE band gaps [eV] of the 39 solids; CP2K: aug-DZVP-MOLOPT-GTH tier 1, 6x6x6 k mesh (wurtzite 6x6x4), RI-RS;
+# FHI-aims: all-electron, tight, 8x8x8 (wurtzite 6x6x4). 'in comparison' = used for the gap opening.
+# solid      exp aims PBE aims HSE06 CP2K PBE HSE06 GTH-PBE HSE06 GTH-PBE0  in comparison
+Ge          0.74     0.00       0.76     0.04          0.65           0.70  no: metallic in PBE (FHI-aims PBE gap < 0.05 eV)
+Si          1.17     0.62       1.21     0.61          1.19           1.19  yes
+SiC         2.42     1.37       2.33     1.36          2.29           2.29  yes
+BP          2.40     1.27       2.04     1.27          2.04           2.05  yes
+AlP         2.50     1.53       2.26     1.55          2.27           2.30  yes
+AlAs        2.23     1.40       2.05     1.40          2.02           2.04  yes
+GaP         2.35     1.64       2.30     1.61          2.26           2.28  yes
+GaAs        1.52     0.53       1.32     0.48          1.13           1.26  yes
+GaSb        0.82     0.00       0.67     0.01          0.54           0.68  no: metallic in PBE (FHI-aims PBE gap < 0.05 eV)
+InP         1.42     0.71       1.42     0.66          1.30           1.38  yes
+InAs        0.42     0.00       0.41     0.00          0.23           0.37  no: metallic in PBE (FHI-aims PBE gap < 0.05 eV)
+InSb        0.24     0.00       0.44     0.00          0.29           0.43  no: metallic in PBE (FHI-aims PBE gap < 0.05 eV)
+ZnS         3.80     2.17       3.30     2.13          3.10           3.28  yes
+ZnSe        2.82     1.28       2.26     1.25          2.04           2.25  yes
+ZnTe        2.39     1.24       2.13     1.26          1.95           2.14  yes
+CdSe        1.90     0.61       1.42     0.59          1.21           1.42  yes
+CdTe        1.57     0.77       1.52     0.77          1.32           1.52  yes
+GaN-zb      3.30     1.63       2.83     1.59          2.65           2.80  yes
+GaN-wz      3.50     1.92       3.15     1.87          2.97           3.11  yes
+InN         0.72     0.00       0.67     0.00          0.51           0.66  no: metallic in PBE (FHI-aims PBE gap < 0.05 eV)
+C           5.50     4.14       5.36     4.17          5.37           5.35  yes
+AlSb        1.69     1.18       1.71     1.17          1.65           1.69  yes
+BN          6.36     4.46       5.88     4.48          5.86           5.86  yes
+CdS         2.55     1.15       2.06     1.12          1.88           2.07  yes
+MgS         4.78     3.55       4.58     3.43          4.48           4.45  yes
+MgTe        3.60     2.30       3.09     2.15          2.89           2.91  yes
+AlN         6.19     4.21       5.63     4.24          5.62           5.62  yes
+MgO         7.90     4.72       6.48     4.63          6.32           6.35  yes
+BAs         1.46     1.20       1.88     1.20          1.85           1.85  yes
+MgSe        2.47     1.87       2.74     1.78          2.62           2.67  yes
+BaS         3.88     2.19       3.06     2.04          2.91           2.91  yes
+BaSe        3.58     2.04       2.84     1.84          2.60           2.61  yes
+BaTe        3.08     1.68       2.36     1.45          2.06           2.10  yes
+NiO         4.00      nan        nan     1.25          4.47           4.46  no: no FHI-aims run (magnetic oxide or VO2)
+MnO         4.00      nan        nan     0.94          2.90           2.87  no: no FHI-aims run (magnetic oxide or VO2)
+VO2         0.60      nan        nan     0.08          0.14           0.14  no: no FHI-aims run (magnetic oxide or VO2)
+NaCl        8.97     5.06       6.36     5.01          6.33           6.31  yes
+LiCl        9.40     6.27       7.58     6.21          7.56           7.52  yes
+LiF        14.20     9.09      11.31     9.03         11.22          11.26  yes

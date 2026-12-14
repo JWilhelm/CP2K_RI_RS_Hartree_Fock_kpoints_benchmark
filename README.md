@@ -16,6 +16,9 @@ contains the exchange matrix in the SCF, the energy, the forces and the stress.
    `D_LP_COMPUTATION NUMERIC`) falls to 0.05 bar when EPS_FILTER is tightened from 10⁻⁶ to 10⁻⁸.
 4. **Si₆₄ with a 4×4×4 k mesh:** HSE06 energy, forces and stress take 3 910 s on 4 nodes (before the load balancing of the d_lP forces; new timings follow).
 5. **Band structures agree with FHI-aims.** Si, GaAs, MgO and NaCl at 7×7×7: the HSE06 gaps differ by at most 54 meV, the gap opening by exact exchange by at most 30 meV.
+6. **HSE06 lattice constants agree with FHI-aims and VASP.** For 36 solids the lattice constant differs from the
+   published HSE06 value by 0.010 Å on average (mean absolute deviation; at most 0.033 Å); with ADMM2 by 0.015 Å (at
+   most 0.041 Å).
 
 | Folder | Content |
 |---|---|
@@ -24,6 +27,7 @@ contains the exchange matrix in the SCF, the energy, the forces and the stress.
 | `3_gaas_quadrature_eps_filter/` | GaAs: stress error against EPS_FILTER, and a check of the plane-wave cutoff |
 | `4_si64_timing/` | Si₆₄ timing on 1 and 4 nodes |
 | `5_band_structure_vs_fhi_aims/` | HSE06 and PBE band structures of Si, GaAs, MgO and NaCl, CP2K against FHI-aims |
+| `6_hse06_lattice_constants/` | HSE06 lattice constants of 36 solids, with and without ADMM2, against FHI-aims and VASP |
 
 ## 1. HSE06 band gaps against FHI-aims (`1_hse06_band_gaps/`)
 
@@ -257,6 +261,40 @@ GTH-PBE0 pseudopotentials, not from the RI-RS exchange.
 | NaCl | 6.311 | 6.360 | 1.302 | 1.297 |
 
 Files: `band_numbers.txt` (gaps, band widths, Ga 3d and anion s levels, CP2K against FHI-aims), `plot_bands.py`, `make_cp2k_k7.py` and `make_aims_bands.py` (inputs), `ga3d_all_electron.txt` and `o2s_all_electron.txt` (GAPW all-electron checks), `inputs_outputs.tar.gz` (all CP2K and FHI-aims inputs and outputs, without wavefunction files).
+
+## 6. HSE06 lattice constants (`6_hse06_lattice_constants/`)
+
+![Lattice constants](6_hse06_lattice_constants/lattice_table36.png)
+
+Lattice constant a0 from CP2K HSE06 minus the published HSE06 value a0^ref for 36 solids, without ADMM (filled circles)
+and with ADMM2 (open squares). References: FHI-aims (Ji et al. 2022 for 19 solids, Zhang et al. 2018 for 8 solids) and
+VASP (Caro et al. 2013 for the wurtzites AlN, GaN and InN, Jana et al. 2018 for 6 Mg and Ba chalcogenides); the
+reference of every solid is in `solids36.py`. The 36 solids are all solids of the band-gap set of section 1 that have a
+published VASP or FHI-aims HSE06 lattice constant. NiO, MnO and VO₂ are left out because no such value exists for them.
+CP2K: GTH-PBE0 pseudopotentials, aug-DZVP-MOLOPT-GTH tier 2, 6×6×6 k mesh (wurtzite 6×6×4), RI_AO_RATIO 3, RS_AO_RATIO
+8, CUTOFF 600 Ry, fixed plane-wave grid (CELL_REF). Cubic solids: seven energies at a0^ref (1 + 0.005 n), n = −3…3,
+third-order Birch-Murnaghan fit. Wurtzites: 15 energies on a grid of five a and three c/a at the u of Caro et al.,
+polynomial fit in a and c/a; the minimum of the energy in u (from u − 0.005, u, u + 0.005) agrees with that u within
+0.0004 for all three. ADMM2: BASIS_PROJECTION, no purification, auxiliary basis admm-dzp from `BASIS_ADMM_UZH`.
+
+| CP2K minus reference, a0 | solids | mean | mean absolute deviation | largest |
+|---|---|---|---|---|
+| HSE06 without ADMM | 36 of 36 | +0.001 Å | 0.010 Å | −0.033 Å (CdTe) |
+| HSE06 with ADMM2 | 36 of 36 | +0.006 Å | 0.015 Å | +0.041 Å (MgSe) |
+
+The wurtzites have c0 within 0.042 Å of Caro et al. without ADMM (0.056 Å with ADMM2). ADMM2 makes the 36 runs at a0^ref
+21 times faster than without ADMM.
+
+![Convergence](6_hse06_lattice_constants/convergence_k_ri_rs.png)
+
+Convergence of the HSE06 band gap of the 39 solids of section 1 and of a0 of Si and GaAs with the k mesh, RI_AO_RATIO and
+RS_AO_RATIO (caption with all details in `convergence_caption.txt`). At the settings above (k 6×6×6, RI_AO_RATIO 3,
+RS_AO_RATIO 8) the mean gap error is 5 meV from the k mesh and below 1 meV from RI_AO_RATIO and RS_AO_RATIO, and a0 is converged to 1.3 mÅ.
+
+Files: `table36.txt` (a0, c0 and deviations of both tables), `solids36.py` (structures and references),
+`make_table36.py` (inputs; `make_table36.py <dir> admm2` for ADMM2), `fit_eos.py`, `fit_wurtzite.py`,
+`compare_table36.py` (table and figure), `inputs_outputs.tar.gz` (all CP2K inputs and outputs of both tables, without
+wavefunction and restart files; cluster paths replaced by placeholders).
 
 ## Not included
 

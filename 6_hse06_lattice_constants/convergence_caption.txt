@@ -1,0 +1,9 @@
+Convergence of the RI-RS HSE06 band gap (39 solids, aug-DZVP-MOLOPT-GTH tier 2; FeO and CoO left out) and of the
+lattice constant of Si and GaAs with the k mesh, RI_AO_RATIO and RS_AO_RATIO. (a)-(c) Mean and maximum |E_g - E_g^ref|,
+E_g^ref = gap at the largest value of the scan (k 8, RI 7, RS 16). In (a) E_g is the minimum gap on the band-structure
+path; in (b) and (c) it is the minimum gap on the 6x6x6 SCF k mesh, because the RI 7 and RS 12/16 runs compute the
+band structure on the mesh only; the mesh gap tracks the path gap within 2 meV for RI 2-5 and RS 10 (up to 21 meV only at
+RS 4/6). All 39 solids are in every point of (b) and (c). Five points use EPS_SCF 1e-6 instead of 1e-7: NiO RI 3 RS 4,
+VO2 RI 5, VO2 RI 3 RS 10/12/16. Their SCF residual stalls at 1e-7..1e-6, a floor that is already in the plain PBE start
+(NiO); the NiO energy is converged to +-1e-10 Ha at the floor, and for VO2 RI 3 RS 8 the gap changes by 0.1 meV between
+EPS_SCF 1e-7 and 1e-6. (d)-(f) a - a^ref from E(a) scans (BM3 fit, fixed plane-wave grid), a^ref at the largest value.

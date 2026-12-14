@@ -1,0 +1,101 @@
+&GLOBAL
+  PRINT_LEVEL MEDIUM
+  PROJECT rihfx_energy_Si_k6
+  RUN_TYPE ENERGY
+&END GLOBAL
+
+&FORCE_EVAL
+  METHOD Quickstep
+  &DFT
+    BASIS_SET_FILE_NAME BASIS_AUG_MOLOPT_GTH
+    POTENTIAL_FILE_NAME POTENTIAL_UZH
+    SORT_BASIS EXP
+    AUTO_BASIS RI_HFX MEDIUM
+    &KPOINTS
+      SCHEME MONKHORST-PACK 6 6 6
+      SYMMETRY F
+    &END KPOINTS
+    &MGRID
+      CUTOFF 600
+      REL_CUTOFF 60
+    &END MGRID
+    &QS
+      EPS_DEFAULT 1.0E-14
+      METHOD GPW
+    &END QS
+    WFN_RESTART_FILE_NAME PBE_Si_k6-RESTART.kp
+    &SCF
+      EPS_EIGVAL 1.0E-11
+      EPS_SCF 1.0E-6
+      MAX_SCF 200
+      SCF_GUESS RESTART
+      &MIXING
+        ALPHA 0.2
+        BETA 0.5
+        METHOD BROYDEN_MIXING
+      &END MIXING
+      &PRINT
+        &RESTART OFF
+        &END RESTART
+      &END PRINT
+    &END SCF
+    &XC
+      &HF
+        FRACTION 0.25
+        &INTERACTION_POTENTIAL
+          POTENTIAL_TYPE SHORTRANGE
+          OMEGA 0.11
+        &END INTERACTION_POTENTIAL
+        &RI
+          RI_METRIC TRUNCATED
+          CUTOFF_RADIUS 1.5
+          ! RI-HFXk aborts unless RI%EPS_PGF_ORB equals QS%EPS_PGF_ORB (1e-7 = sqrt(EPS_DEFAULT 1e-14))
+          EPS_PGF_ORB 1.0E-7
+          &PRINT
+            KP_RI_MEMORY_ESTIMATE
+          &END PRINT
+        &END RI
+      &END HF
+      &XC_FUNCTIONAL
+        &PBE
+          SCALE_C 1.0
+          SCALE_X 0.0
+        &END PBE
+        &XWPBE
+          SCALE_X -0.25
+          SCALE_X0 1.0
+          OMEGA 0.11
+        &END XWPBE
+      &END XC_FUNCTIONAL
+    &END XC
+    &PRINT
+      &BAND_STRUCTURE
+        ADDED_MOS 4
+        FILE_NAME rihfx_energy_Si_k6.bs
+        &KPOINT_SET
+          NPOINTS 0
+          UNITS B_VECTOR
+          SPECIAL_POINT GAMMA 0.0 0.0 0.0
+          SPECIAL_POINT X 0.5 0.0 0.5
+          SPECIAL_POINT L 0.5 0.5 0.5
+        &END KPOINT_SET
+      &END BAND_STRUCTURE
+    &END PRINT
+  &END DFT
+  &SUBSYS
+    &CELL
+      A 0.00000000 2.71550000 2.71550000
+      B 2.71550000 0.00000000 2.71550000
+      C 2.71550000 2.71550000 0.00000000
+    &END CELL
+    &COORD
+      Si  0.00000000 0.00000000 0.00000000
+      Si  1.35775000 1.35775000 1.35775000
+    &END COORD
+    &KIND Si
+      ELEMENT Si
+      BASIS_SET aug-DZVP-MOLOPT-GTH-q4-tier-1
+      POTENTIAL GTH-PBE0-q4
+    &END KIND
+  &END SUBSYS
+&END FORCE_EVAL

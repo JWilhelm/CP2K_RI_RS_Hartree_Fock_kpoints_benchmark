@@ -28,6 +28,7 @@ contains the exchange matrix in the SCF, the energy, the forces and the stress.
 | `4_si64_timing/` | Si₆₄ timing on 1 and 4 nodes |
 | `5_band_structure_vs_fhi_aims/` | HSE06 and PBE band structures of Si, GaAs, MgO and NaCl, CP2K against FHI-aims |
 | `6_hse06_lattice_constants/` | HSE06 lattice constants of 36 solids, with and without ADMM2, against FHI-aims and VASP |
+| `7_comparison_ri_hfxk/` | RI-RS against RI-HFXk (`&HF%RI`): time, memory and energy for Si, GaAs, MgO and Si₈ |
 
 ## 1. HSE06 band gaps against FHI-aims (`1_hse06_band_gaps/`)
 

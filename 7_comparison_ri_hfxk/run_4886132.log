@@ -1,0 +1,17 @@
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - cn0664, task  0  0 [2876919]: mask |BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB| set
+17:41:40 start PBE_MgO_sr_rc8_k3.inp step 0
+17:41:45 end PBE_MgO_sr_rc8_k3.inp exit 0
+4886132.0|00:00:05|335404K|0|322416981
+17:41:47 start rirs_energy_MgO_sr_rc8_k3.inp step 1
+17:42:02 end rirs_energy_MgO_sr_rc8_k3.inp exit 0
+4886132.1|00:00:15|1106952K|0|514947754
+17:42:04 start rirs_force_MgO_sr_rc8_k3.inp step 2
+17:42:47 end rirs_force_MgO_sr_rc8_k3.inp exit 0
+4886132.2|00:00:42|2485848K|0|2453380778
+17:42:49 start rihfx_energy_MgO_sr_rc8_k3.inp step 3
+17:43:52 end rihfx_energy_MgO_sr_rc8_k3.inp exit 0
+4886132.3|00:01:03|35453.50M|0|5757823.50K
+17:43:54 start rihfx_force_MgO_sr_rc8_k3.inp step 4
+17:44:59 end rihfx_force_MgO_sr_rc8_k3.inp exit 0
+4886132.4|00:01:05|36292360K|0|5757228K

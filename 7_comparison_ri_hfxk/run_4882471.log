@@ -1,0 +1,56 @@
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - cn1855, task  0  0 [1363848]: mask |BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB| set
+14:19:27 start PBE_Si_k4.inp step 0
+14:19:34 end PBE_Si_k4.inp exit 0
+4882471.0|00:00:07|387164K|0|345428309
+14:19:36 start rirs_energy_Si_k4.inp step 1
+14:19:51 end rirs_energy_Si_k4.inp exit 0
+4882471.1|00:00:15|1053716K|0|530579114
+14:19:53 start rirs_force_Si_k4.inp step 2
+14:21:24 end rirs_force_Si_k4.inp exit 0
+4882471.2|00:01:30|2188596K|0|2063583061
+14:21:26 start PBE_GaAs_k4.inp step 3
+14:21:32 end PBE_GaAs_k4.inp exit 0
+4882471.3|00:00:06|468756K|0|369155K
+14:21:34 start rirs_energy_GaAs_k4.inp step 4
+14:22:01 end rirs_energy_GaAs_k4.inp exit 0
+4882471.4|00:00:27|1586760K|0|770650965
+14:22:03 start rirs_force_GaAs_k4.inp step 5
+14:25:10 end rirs_force_GaAs_k4.inp exit 0
+4882471.5|00:03:08|3336684K|0|2996895K
+14:25:12 start PBE_MgO_k4.inp step 6
+14:25:20 end PBE_MgO_k4.inp exit 0
+4882471.6|00:00:08|450604K|0|362416298
+14:25:22 start rirs_energy_MgO_k4.inp step 7
+14:27:04 end rirs_energy_MgO_k4.inp exit 0
+4882471.7|00:01:41|2073536K|0|793411242
+14:27:06 start rirs_force_MgO_k4.inp step 8
+14:33:40 end rirs_force_MgO_k4.inp exit 0
+4882471.8|00:06:34|4884660K|0|4848731306
+14:33:42 start PBE_Si8_k4.inp step 9
+14:33:52 end PBE_Si8_k4.inp exit 0
+4882471.9|00:00:10|421128K|0|416079018
+14:33:54 start rirs_energy_Si8_k4.inp step 10
+14:34:29 end rirs_energy_Si8_k4.inp exit 0
+4882471.10|00:00:34|1095240K|16|1059797K
+14:34:31 start rirs_force_Si8_k4.inp step 11
+14:36:27 end rirs_force_Si8_k4.inp exit 0
+4882471.11|00:01:58|10371096K|4|10282111K
+14:36:29 start PBE_Si_sr_k4.inp step 12
+14:36:34 end PBE_Si_sr_k4.inp exit 0
+4882471.12|00:00:05|335152K|0|327721130
+14:36:36 start rirs_energy_Si_sr_k4.inp step 13
+14:36:44 end rirs_energy_Si_sr_k4.inp exit 0
+4882471.13|00:00:07|507584K|0|405395.50K
+14:36:46 start rirs_force_Si_sr_k4.inp step 14
+14:37:00 end rirs_force_Si_sr_k4.inp exit 0
+4882471.14|00:00:15|767044K|0|737922218
+14:37:02 start PBE_MgO_sr_k4.inp step 15
+14:37:07 end PBE_MgO_sr_k4.inp exit 0
+4882471.15|00:00:07|336488K|0|319161.50K
+14:37:09 start rirs_energy_MgO_sr_k4.inp step 16
+14:37:24 end rirs_energy_MgO_sr_k4.inp exit 0
+4882471.16|00:00:15|1078600K|0|506743637
+14:37:26 start rirs_force_MgO_sr_k4.inp step 17
+14:38:09 end rirs_force_MgO_sr_k4.inp exit 0
+4882471.17|00:00:43|2451504K|0|2440555690

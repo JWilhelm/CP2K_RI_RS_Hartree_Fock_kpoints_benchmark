@@ -1,0 +1,38 @@
+CPU_SET_HEX_STR_SIZE: 257, Size of mstr: 257
+cpu-bind=MASK - cn0437, task  0  0 [3168238]: mask |BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB|BBBBBBBB| set
+16:19:02 start PBE_Si_k4.inp step 0
+16:19:09 end PBE_Si_k4.inp exit 0
+4884713.0|00:00:07|389136K|0|336939K
+16:19:11 start rirs_energy_Si_k4.inp step 1
+16:19:30 end rirs_energy_Si_k4.inp exit 0
+4884713.1|00:00:20|1331632K|0|1202421K
+16:19:32 start PBE_GaAs_k4.inp step 2
+16:19:40 end PBE_GaAs_k4.inp exit 0
+4884713.2|00:00:06|472644K|0|377900373
+16:19:42 start rirs_energy_GaAs_k4.inp step 3
+16:20:19 end rirs_energy_GaAs_k4.inp exit 0
+4884713.3|00:00:37|1609224K|0|791211690
+16:20:21 start PBE_MgO_k4.inp step 4
+16:20:28 end PBE_MgO_k4.inp exit 0
+4884713.4|00:00:07|450672K|0|353215K
+16:20:30 start rirs_energy_MgO_k4.inp step 5
+16:21:32 end rirs_energy_MgO_k4.inp exit 0
+4884713.5|00:01:02|2085528K|0|815186090
+16:21:35 start PBE_Si8_k4.inp step 6
+16:21:44 end PBE_Si8_k4.inp exit 0
+4884713.6|00:00:10|420096K|0|416414549
+16:21:46 start rirs_energy_Si8_k4.inp step 7
+16:22:18 end rirs_energy_Si8_k4.inp exit 0
+4884713.7|00:00:31|3880424K|0|3939066709
+16:22:21 start PBE_Si_sr_k4.inp step 8
+16:22:25 end PBE_Si_sr_k4.inp exit 0
+4884713.8|00:00:04|335660K|0|327413418
+16:22:27 start rirs_energy_Si_sr_k4.inp step 9
+16:22:35 end rirs_energy_Si_sr_k4.inp exit 0
+4884713.9|00:00:08|719088K|0|697465685
+16:22:37 start PBE_MgO_sr_k4.inp step 10
+16:22:42 end PBE_MgO_sr_k4.inp exit 0
+4884713.10|00:00:05|336540K|0|326713685
+16:22:44 start rirs_energy_MgO_sr_k4.inp step 11
+16:23:01 end rirs_energy_MgO_sr_k4.inp exit 0
+4884713.11|00:00:17|1082108K|0|509036885

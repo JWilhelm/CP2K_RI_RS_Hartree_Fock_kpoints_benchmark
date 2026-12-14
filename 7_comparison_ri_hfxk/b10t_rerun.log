@@ -1,0 +1,30 @@
+Lmod has detected the following error: The following module(s) are unknown:
+"chem/CP2K/2024.1-foss-2023b-gcc-openmpi-openblas-libgrpp"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore_cache load
+"chem/CP2K/2024.1-foss-2023b-gcc-openmpi-openblas-libgrpp"
+
+Also make sure that all modulefiles written in TCL start with the string
+#%Module
+
+
+
+Note: the module "tools/cURL/7.86.0-GCCcore-12.2.0" cannot be unloaded because
+it was not loaded.
+
+<home>/.bashrc: line 57: cdcalc: command not found
+15:32:21 start MgO
+15:34:19 end MgO exit 0
+15:34:19 start Si
+15:34:57 end Si exit 0
+15:34:57 start GaAs
+15:35:59 end GaAs exit 0
+15:35:59 start Si8
+15:36:54 end Si8 exit 0
+15:36:54 start Si_sr
+15:37:09 end Si_sr exit 0
+15:37:09 start MgO_sr
+15:37:39 end MgO_sr exit 0
+ALLDONE

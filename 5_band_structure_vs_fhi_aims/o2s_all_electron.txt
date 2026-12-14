@@ -1,0 +1,4 @@
+CP2K GAPW AE pob-TZVP-rev2 nonrel    O 2s PBE  -17.215 HSE06  -18.745 shift  -1.529 eV | gap(Γ) PBE  4.819 HSE06  6.589
+FHI-aims nonrel                      O 2s PBE  -17.198 HSE06  -18.723 shift  -1.525 eV | gap(Γ) PBE  4.773 HSE06  6.540
+CP2K GTH aug-TZVP-t1                 O 2s PBE  -17.250 HSE06  -18.833 shift  -1.583 eV | gap(Γ) PBE  4.694 HSE06  6.428
+FHI-aims ZORA                        O 2s PBE  -17.243 HSE06  -18.772 shift  -1.529 eV | gap(Γ) PBE  4.718 HSE06  6.482

@@ -1,0 +1,9 @@
+CP2K GAPW AE pob-TZVP-rev2 nonrel PBE      Ga 3d  -15.260  gap(Γ)  1.653  VB width  12.262 eV
+CP2K GAPW AE pob-TZVP-rev2 nonrel HSE06    Ga 3d  -17.778  gap(Γ)  2.618  VB width  13.421 eV
+FHI-aims nonrel PBE                        Ga 3d  -15.304  gap(Γ)  1.189  VB width  12.402 eV
+FHI-aims nonrel HSE06                      Ga 3d  -17.824  gap(Γ)  2.032  VB width  13.654 eV
+CP2K GTH-PBE aug-DZVP-t1 PBE               Ga 3d  -14.872  gap(Γ)  0.483  VB width  12.760 eV
+CP2K GTH-PBE0 aug-DZVP-t1 HSE06            Ga 3d  -17.687  gap(Γ)  1.281  VB width  13.963 eV
+CP2K GTH-PBE0 aug-TZVP-t1 HSE06            Ga 3d  -17.549  gap(Γ)  1.256  VB width  13.968 eV
+FHI-aims ZORA PBE                          Ga 3d  -14.781  gap(Γ)  0.531  VB width  12.736 eV
+FHI-aims ZORA HSE06                        Ga 3d  -17.285  gap(Γ)  1.319  VB width  14.001 eV

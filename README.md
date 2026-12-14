@@ -14,7 +14,8 @@ contains the exchange matrix in the SCF, the energy, the forces and the stress.
    stop on purpose with an error message for a combination that is not implemented.
 3. **The quadrature for d_lP converges with EPS_FILTER.** The largest stress error of the 272 runs (9.7 bar, GaAs,
    `D_LP_COMPUTATION NUMERIC`) falls to 0.05 bar when EPS_FILTER is tightened from 10⁻⁶ to 10⁻⁸.
-4. **Si₆₄ with a 4×4×4 k mesh:** HSE06 energy, forces and stress take 3 910 s on 4 nodes.
+4. **Si₆₄ with a 4×4×4 k mesh:** HSE06 energy, forces and stress take 3 910 s on 4 nodes (before the load balancing of the d_lP forces; new timings follow).
+5. **Band structures agree with FHI-aims.** Si, GaAs, MgO and NaCl at 7×7×7: the HSE06 gaps differ by at most 54 meV, the gap opening by exact exchange by at most 30 meV.
 
 | Folder | Content |
 |---|---|
@@ -22,6 +23,7 @@ contains the exchange matrix in the SCF, the energy, the forces and the stress.
 | `2_debug_forces_stress/` | 272 runs: analytic forces and stress against finite differences |
 | `3_gaas_quadrature_eps_filter/` | GaAs: stress error against EPS_FILTER, and a check of the plane-wave cutoff |
 | `4_si64_timing/` | Si₆₄ timing on 1 and 4 nodes |
+| `5_band_structure_vs_fhi_aims/` | HSE06 and PBE band structures of Si, GaAs, MgO and NaCl, CP2K against FHI-aims |
 
 ## 1. HSE06 band gaps against FHI-aims (`1_hse06_band_gaps/`)
 
@@ -230,6 +232,31 @@ The total energies of the four runs agree within 3·10⁻¹¹ eV (10⁻¹² Hart
 In the file names `a8` stands for the code of this pull request and `h36` for the earlier version; `n1` and `n4` are
 the number of nodes. The timing report cuts routine names after 30 characters
 (`forces_stress_from_d_lP_analyt`).
+
+## 5. Band structures against FHI-aims (`5_band_structure_vs_fhi_aims/`)
+
+![Band structures](5_band_structure_vs_fhi_aims/bands_cp2k_vs_aims.png)
+
+Band structures of (a) Si, (b) GaAs, (c) MgO and (d) NaCl along Γ-X-W-K-Γ-L-U-W-L-K, HSE06 (red) and PBE (blue),
+CP2K (solid) and FHI-aims (dashed), each relative to its own valence-band maximum E_VBM. Same experimental geometries and
+the same 7x7x7 Monkhorst-Pack k mesh in both codes (odd, contains Γ). CP2K: basis aug-DZVP-MOLOPT-GTH tier 1 in (a), (b)
+and (d), aug-TZVP-MOLOPT-GTH tier 1 in (c); HSE06 with the exact exchange from RI-RS (RI_AO_RATIO 3, RS_AO_RATIO 8) and
+GTH-PBE0 pseudopotentials, PBE with GTH-PBE pseudopotentials; the exact exchange is computed directly at every k point of
+the path. FHI-aims: all-electron, tight species defaults, scalar-relativistic atomic ZORA; on the path the exact exchange
+is Fourier-interpolated from the k mesh. The Ga 3d bands of GaAs (below the plotted window) lie 0.4 eV deeper in CP2K
+with the GTH-PBE0 pseudopotential, and the O 2s band of MgO is shifted by exact exchange 54 meV more than in FHI-aims;
+all-electron CP2K calculations (GAPW, pob-TZVP-rev2, non-relativistic, compared with non-relativistic FHI-aims) give the
+same shift by exact exchange as FHI-aims within 2 meV (Ga 3d) and 4 meV (O 2s), so these differences come from the
+GTH-PBE0 pseudopotentials, not from the RI-RS exchange.
+
+| HSE06 gap in eV | CP2K | FHI-aims | gap opening HSE06 − PBE, CP2K | FHI-aims |
+|---|---|---|---|---|
+| Si (indirect) | 1.202 | 1.179 | 0.593 | 0.590 |
+| GaAs | 1.281 | 1.319 | 0.798 | 0.788 |
+| MgO | 6.428 | 6.482 | 1.734 | 1.764 |
+| NaCl | 6.311 | 6.360 | 1.302 | 1.297 |
+
+Files: `band_numbers.txt` (gaps, band widths, Ga 3d and anion s levels, CP2K against FHI-aims), `plot_bands.py`, `make_cp2k_k7.py` and `make_aims_bands.py` (inputs), `ga3d_all_electron.txt` and `o2s_all_electron.txt` (GAPW all-electron checks), `inputs_outputs.tar.gz` (all CP2K and FHI-aims inputs and outputs, without wavefunction files).
 
 ## Not included
 

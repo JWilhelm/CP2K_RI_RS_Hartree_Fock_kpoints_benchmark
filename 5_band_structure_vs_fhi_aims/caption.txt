@@ -1,0 +1,11 @@
+Band structures of (a) Si, (b) GaAs, (c) MgO and (d) NaCl along Γ-X-W-K-Γ-L-U-W-L-K, HSE06 (red) and PBE (blue),
+CP2K (solid) and FHI-aims (dashed), each relative to its own valence-band maximum E_VBM. Same experimental geometries and
+the same 7x7x7 Monkhorst-Pack k mesh in both codes (odd, contains Γ). CP2K: basis aug-DZVP-MOLOPT-GTH tier 1 in (a), (b)
+and (d), aug-TZVP-MOLOPT-GTH tier 1 in (c); HSE06 with the exact exchange from RI-RS (RI_AO_RATIO 3, RS_AO_RATIO 8) and
+GTH-PBE0 pseudopotentials, PBE with GTH-PBE pseudopotentials; the exact exchange is computed directly at every k point of
+the path. FHI-aims: all-electron, tight species defaults, scalar-relativistic atomic ZORA; on the path the exact exchange
+is Fourier-interpolated from the k mesh. The Ga 3d bands of GaAs (below the plotted window) lie 0.4 eV deeper in CP2K
+with the GTH-PBE0 pseudopotential, and the O 2s band of MgO is shifted by exact exchange 54 meV more than in FHI-aims;
+all-electron CP2K calculations (GAPW, pob-TZVP-rev2, non-relativistic, compared with non-relativistic FHI-aims) give the
+same shift by exact exchange as FHI-aims within 2 meV (Ga 3d) and 4 meV (O 2s), so these differences come from the
+GTH-PBE0 pseudopotentials, not from the RI-RS exchange.

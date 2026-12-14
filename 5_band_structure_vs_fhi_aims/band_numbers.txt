@@ -1,0 +1,27 @@
+Si (CP2K basis aug-DZVP-t1)
+  gap at Γ                           | HSE06 CP2K    3.363 aims    3.331 diff     +31 meV | PBE   CP2K    2.601 aims    2.558 diff     +43 meV
+  gap on path                        | HSE06 CP2K    1.202 aims    1.179 diff     +23 meV | PBE   CP2K    0.609 aims    0.589 diff     +19 meV
+  width of lowest conduction band    | HSE06 CP2K    3.914 aims    3.928 diff     -15 meV | PBE   CP2K    3.703 aims    3.716 diff     -13 meV
+  valence band width (4 sp bands)    | HSE06 CP2K   13.260 aims   13.289 diff     -29 meV | PBE   CP2K   11.942 aims   11.969 diff     -28 meV
+  splitting of the VBM at Γ          | HSE06 CP2K    0.000 aims    0.000 diff      +0 meV | PBE   CP2K    0.000 aims    0.000 diff      +0 meV
+GaAs (CP2K basis aug-DZVP-t1)
+  gap at Γ                           | HSE06 CP2K    1.281 aims    1.319 diff     -38 meV | PBE   CP2K    0.483 aims    0.531 diff     -49 meV
+  gap on path                        | HSE06 CP2K    1.281 aims    1.319 diff     -38 meV | PBE   CP2K    0.483 aims    0.531 diff     -49 meV
+  width of lowest conduction band    | HSE06 CP2K    4.156 aims    4.150 diff      +6 meV | PBE   CP2K    4.133 aims    4.120 diff     +12 meV
+  valence band width (4 sp bands)    | HSE06 CP2K   13.963 aims   14.001 diff     -39 meV | PBE   CP2K   12.760 aims   12.736 diff     +24 meV
+  Ga 3d bands at Γ (mean of 5)       | HSE06 CP2K  -17.687 aims  -17.285 diff    -402 meV | PBE   CP2K  -14.872 aims  -14.781 diff     -91 meV
+  splitting of the VBM at Γ          | HSE06 CP2K    0.000 aims    0.000 diff      +0 meV | PBE   CP2K    0.000 aims    0.000 diff      +0 meV
+MgO (CP2K basis aug-TZVP-t1)
+  gap at Γ                           | HSE06 CP2K    6.428 aims    6.482 diff     -54 meV | PBE   CP2K    4.694 aims    4.718 diff     -24 meV
+  gap on path                        | HSE06 CP2K    6.428 aims    6.482 diff     -54 meV | PBE   CP2K    4.694 aims    4.718 diff     -24 meV
+  width of lowest conduction band    | HSE06 CP2K    7.228 aims    7.185 diff     +43 meV | PBE   CP2K    6.946 aims    6.920 diff     +26 meV
+  anion p band width                 | HSE06 CP2K    4.911 aims    4.901 diff     +10 meV | PBE   CP2K    4.608 aims    4.607 diff      +1 meV
+  anion s band at Γ                  | HSE06 CP2K  -18.833 aims  -18.772 diff     -61 meV | PBE   CP2K  -17.250 aims  -17.243 diff      -7 meV
+  splitting of the VBM at Γ          | HSE06 CP2K    0.002 aims    0.000 diff      +2 meV | PBE   CP2K    0.001 aims    0.000 diff      +1 meV
+NaCl (CP2K basis aug-DZVP-t1)
+  gap at Γ                           | HSE06 CP2K    6.311 aims    6.360 diff     -49 meV | PBE   CP2K    5.009 aims    5.063 diff     -54 meV
+  gap on path                        | HSE06 CP2K    6.311 aims    6.360 diff     -49 meV | PBE   CP2K    5.009 aims    5.063 diff     -54 meV
+  width of lowest conduction band    | HSE06 CP2K    4.036 aims    4.025 diff     +10 meV | PBE   CP2K    3.958 aims    3.944 diff     +13 meV
+  anion p band width                 | HSE06 CP2K    2.028 aims    2.029 diff      -1 meV | PBE   CP2K    1.898 aims    1.896 diff      +2 meV
+  anion s band at Γ                  | HSE06 CP2K  -13.846 aims  -13.845 diff      -1 meV | PBE   CP2K  -12.640 aims  -12.637 diff      -3 meV
+  splitting of the VBM at Γ          | HSE06 CP2K    0.001 aims    0.000 diff      +1 meV | PBE   CP2K    0.000 aims    0.000 diff      +0 meV

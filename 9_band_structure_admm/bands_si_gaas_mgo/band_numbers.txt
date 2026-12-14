@@ -1,0 +1,15 @@
+Si: no ADMM before vs after this change, max |diff| 2.79e-03 eV (91 k points, all bands)
+  gap at Γ                   no ADMM     3.363  ADMM2     3.357  diff     -5 meV
+  gap on path                no ADMM     1.202  ADMM2     1.185  diff    -17 meV
+  lowest valence band at Γ   no ADMM   -13.260  ADMM2   -13.283  diff    -23 meV
+  max |ADMM2 - no ADMM| occupied bands     23 meV, lowest 4 conduction bands     53 meV
+GaAs: no ADMM before vs after this change, max |diff| 1.28e-03 eV (91 k points, all bands)
+  gap at Γ                   no ADMM     1.281  ADMM2     1.253  diff    -28 meV
+  gap on path                no ADMM     1.281  ADMM2     1.253  diff    -28 meV
+  lowest valence band at Γ   no ADMM   -17.717  ADMM2   -17.856  diff   -139 meV
+  max |ADMM2 - no ADMM| occupied bands    142 meV, lowest 4 conduction bands    134 meV
+MgO: no ADMM before vs after this change, max |diff| 5.51e-03 eV (91 k points, all bands)
+  gap at Γ                   no ADMM     6.353  ADMM2     6.110  diff   -243 meV
+  gap on path                no ADMM     6.353  ADMM2     6.110  diff   -243 meV
+  lowest valence band at Γ   no ADMM   -76.986  ADMM2   -77.351  diff   -365 meV
+  max |ADMM2 - no ADMM| occupied bands    480 meV, lowest 4 conduction bands    264 meV
